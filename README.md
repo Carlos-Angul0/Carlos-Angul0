@@ -1,7 +1,5 @@
 ## 👉 Sobre mí
-Soy **Desarrollador Software Python**, actualmente estoy en proceso de aprendizaje en la parte del Backend con el framework **Django** y en la parte del FrontEnd con **React Js**. 
-
-También soy apasionado por los datos y todo lo que puedes extraer de ellos. :chart_with_upwards_trend:
+Apasionado por los datos y todo lo que puedes extraer de ellos. :chart_with_upwards_trend:
 Tengo conocimiento en análisis de datos con Python, las librerías pandas y numpy. :snake: 
 
 ## Lo que encontrarás
